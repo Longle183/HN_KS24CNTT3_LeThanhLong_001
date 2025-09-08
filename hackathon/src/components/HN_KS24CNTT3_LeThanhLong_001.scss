@@ -1,0 +1,96 @@
+@import 'bootstrap/scss/bootstrap';
+.todo-card {
+  background-color: #ff4d4d;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-family: 'Arial', sans-serif;
+
+  .card-title {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  .card-text {
+    font-size: 1.1rem;
+    opacity: 0.9;
+  }
+
+  .list-group-item {
+    background-color: #ff6666;
+    border: none;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    color: white;
+
+    &:hover {
+      background-color: #ff8080;
+    }
+
+    .form-check-label {
+      margin-left: 10px;
+      font-size: 1.1rem;
+    }
+
+    .text-decoration-line-through {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+
+    .btn-danger {
+      background-color: #cc0000;
+      border: none;
+
+      &:hover {
+        background-color: #990000;
+      }
+    }
+  }
+
+  .input-group {
+    .form-control {
+      border: none;
+      border-radius: 5px 0 0 5px;
+      background-color: white;
+      color: #333;
+
+      &::placeholder {
+        color: #999;
+      }
+    }
+
+    .btn-primary {
+      background-color: #0066cc;
+      border: none;
+      border-radius: 0 5px 5px 0;
+      color: white;
+
+      &:hover {
+        background-color: #004d99;
+      }
+    }
+  }
+
+  h5 {
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+
+  .form-switch {
+    .form-check-input {
+      width: 2.5em;
+      height: 1.5em;
+    }
+
+    .form-check-label {
+      color: white;
+      margin-left: 10px;
+    }
+  }
+}
+
+.container {
+  max-width: 500px;
+}
+
